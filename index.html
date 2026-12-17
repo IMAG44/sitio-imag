@@ -185,52 +185,114 @@
     .footer-socials a:hover { color: var(--accent); }
     .footer-bottom { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; color: var(--muted); }
     .floating-wa { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent); color: var(--accent-ink); padding: 0.75rem 1.15rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
+    .announcement-bar { background: var(--accent); color: var(--accent-ink); padding: 0.55rem 1.5rem; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; display: flex; justify-content: center; align-items: center; gap: 0.85rem; flex-wrap: wrap; }
+    .announcement-link { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+    .header-actions { display: flex; align-items: center; gap: 0.65rem; }
+    .lang-toggle-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); padding: 0.55rem 0.7rem; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; border-radius: var(--radius); }
+    .lang-toggle-btn:hover { border-color: var(--accent); color: var(--text); }
+    .packages-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.5rem; align-items: stretch; }
+    .package-card { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; display: flex; flex-direction: column; }
+    .package-card.is-featured { border-color: var(--accent); box-shadow: var(--card-shadow); }
+    .package-badge { display: inline-block; align-self: flex-start; border: 1px solid var(--accent); color: var(--accent); padding: 0.25rem 0.65rem; font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 1rem; }
+    .package-head h3 { font-size: 1.7rem; line-height: 1.15; }
+    .package-sub { color: var(--muted); font-size: 0.85rem; margin-top: 0.35rem; }
+    .package-price { margin-top: 1.1rem; font-family: var(--font-display); font-size: 1.45rem; color: var(--accent); }
+    .package-list { list-style: none; margin: 1.5rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.65rem; flex: 1; font-size: 0.88rem; }
+    .package-list li { display: flex; gap: 0.55rem; align-items: flex-start; }
+    .pkg-check { color: var(--accent); font-weight: 600; }
+    .package-cta { text-align: center; width: 100%; }
+    .reviews-carousel { margin-top: 2.5rem; }
+    .review-slide { display: none; grid-template-columns: 0.9fr 1.1fr; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+    .review-slide.is-active { display: grid; }
+    .review-photo { min-height: 320px; max-height: 440px; overflow: hidden; }
+    .review-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .review-body { padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; gap: 1.25rem; }
+    .review-stars { color: var(--accent); letter-spacing: 0.2em; font-size: 0.95rem; }
+    .review-quote { font-family: var(--font-display); font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.38; color: var(--text); }
+    .review-author { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.82rem; color: var(--muted); }
+    .review-author strong { color: var(--text); font-weight: 500; letter-spacing: 0.04em; }
+    .reviews-dots { margin-top: 1.15rem; display: flex; justify-content: center; gap: 0.5rem; }
+    .review-dot { width: 28px; height: 4px; border: 0; background: var(--border); cursor: pointer; transition: background 0.2s ease; }
+    .review-dot.is-active { background: var(--accent); }
+    .faq-container { max-width: 860px; }
+    .faq-list { margin-top: 2.5rem; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-trigger { width: 100%; background: transparent; border: 0; color: var(--text); padding: 1.35rem 0; text-align: left; font-family: var(--font-display); font-size: 1.35rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .faq-trigger:hover { color: var(--accent); }
+    .faq-icon { color: var(--accent); font-size: 1.25rem; flex-shrink: 0; }
+    .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.28s ease; }
+    .faq-panel.is-open { grid-template-rows: 1fr; }
+    .faq-panel-inner { overflow: hidden; }
+    .faq-panel-inner p { padding-bottom: 1.4rem; color: var(--muted); font-size: 0.94rem; line-height: 1.7; }
+    .imag-quote-modal { position: fixed; inset: 0; z-index: 70; background: rgba(10,10,10,0.86); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 1rem; }
+    .imag-quote-modal.is-open { display: flex; }
+    .imag-quote-dialog { width: 100%; max-width: 540px; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; max-height: 92vh; overflow-y: auto; }
+    .imag-quote-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 0.5rem; }
+    .imag-quote-head h3 { font-size: 1.65rem; line-height: 1.15; }
+    .imag-quote-close { width: 36px; height: 36px; border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer; flex-shrink: 0; }
+    .imag-quote-fields { margin-top: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+    .imag-quote-label { display: block; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.45rem; }
+    .imag-quote-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .imag-quote-chip { background: var(--bg); border: 1px solid var(--border); color: var(--muted); padding: 0.5rem 0.85rem; font-size: 0.8rem; cursor: pointer; border-radius: var(--radius); }
+    .imag-quote-chip.is-active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+    .imag-quote-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    .imag-quote-input { width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 0.65rem 0.75rem; font-size: 0.85rem; border-radius: var(--radius); }
+    .imag-quote-actions { margin-top: 1.5rem; }
     @media (max-width: 1024px) {
       .services-grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-columns3, .grid-asymmetric { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-columns3, .grid-asymmetric, .packages-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid-asymmetric .card-wide { grid-column: span 2; }
     }
     @media (max-width: 720px) {
       header { padding: 1rem 1.25rem; }
       nav { display: none; }
       .hero-full, .hero-split { padding: 4rem 1.25rem; }
-      .hero-split-grid { grid-template-columns: 1fr; }
+      .hero-split-grid, .review-slide.is-active, .imag-quote-two { grid-template-columns: 1fr; }
       .hero-media img { height: 380px; }
       section { padding: 4rem 1.25rem; }
-      .grid-columns3, .grid-editorial2, .grid-asymmetric, .services-grid2, .services-grid4 { grid-template-columns: 1fr; }
+      .grid-columns3, .grid-editorial2, .grid-asymmetric, .services-grid2, .services-grid4, .packages-grid { grid-template-columns: 1fr; }
       .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
       .grid-asymmetric .card-wide { grid-column: span 1; }
       .reel-card { flex: 0 0 76vw; }
+      .review-body { padding: 1.5rem; }
     }
   </style>
 </head>
 <body data-template-id="imag-001">
+  <div id="imag-announcement-bar" class="announcement-bar">
+      <span data-i18n-key="announcementText">Agenda 2026–2027 abierta — Consulta disponibilidad para tu fecha</span>
+      
+    </div>
   <header>
     <a class="brand" href="#inicio">IMAG</a>
     <nav>
-      <a href="#portafolio">Portafolio</a>
+      <a href="#portafolio" data-i18n-key="navPortfolio">Portafolio</a>
       
-      <a href="#servicios">Servicios</a>
-      <a href="#invitaciones">Invitaciones Digitales</a>
-      <a href="#contacto">Contacto</a>
+      
+      <a href="#servicios" data-i18n-key="navServices">Servicios</a>
+      <a href="#invitaciones" data-i18n-key="navInvitations">Invitaciones Digitales</a>
+      <a href="#contacto" data-i18n-key="navContact">Contacto</a>
     </nav>
-    <a class="btn-outline" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar fecha</a>
+    <div class="header-actions">
+      
+      <a class="btn-outline" data-imag-track="quote" data-imag-quote-trigger="1" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer"><span data-i18n-key="navQuoteCta">Cotizar fecha</span></a>
+    </div>
   </header>
   <main>
     <section id="inicio" class="hero hero-full hero-left">
       
       <div class="hero-full-scrim" aria-hidden="true"></div>
       <div class="container hero-full-content">
-        <p class="kicker">FOTOGRAFÍA Y VIDEO EDITORIAL</p>
-        <h1>Historias reales, capturadas con luz natural y estética atemporal.</h1>
-        <p class="sub">Bodas, XV Años y sesiones de estudio en México y Estados Unidos.</p>
+        <p class="kicker" data-i18n-key="heroKicker">FOTOGRAFÍA Y VIDEO EDITORIAL</p>
+        <h1 data-i18n-key="heroTitle">Historias reales, capturadas con luz natural y estética atemporal.</h1>
+        <p class="sub" data-i18n-key="heroSubtitle">Bodas, XV Años y sesiones de estudio en México y Estados Unidos.</p>
         <div class="actions">
-          <a class="btn-primary" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
-          <a class="btn-outline hero-btn-outline" href="#portafolio">Ver Portafolio</a>
+          <a class="btn-primary" data-imag-track="quote" data-imag-quote-trigger="1" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer"><span data-i18n-key="heroPrimaryCta">Cotizar por WhatsApp</span></a>
+          <a class="btn-outline hero-btn-outline" href="#portafolio" data-i18n-key="heroSecondaryCta">Ver Portafolio</a>
         </div>
       </div>
     </section>
-    <section id="portafolio"><div class="container"><div class="section-head"><p class="kicker">Archivo seleccionado</p><h2>Portafolio</h2><p class="muted">Una curaduría de luz natural, momentos genuinos y dirección editorial en cada celebración.</p></div><div class="filter-bar" role="group" aria-label="Filtrar portafolio por categoría"><button type="button" class="filter-btn is-active" data-filter="Todo" aria-pressed="true">Todo <span class="filter-count">09</span></button><button type="button" class="filter-btn" data-filter="Bodas" aria-pressed="false">Bodas <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="XV Años" aria-pressed="false">XV Años <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial <span class="filter-count">03</span></button></div><div class="portfolio-grid grid-asymmetric">
+    <section id="portafolio"><div class="container"><div class="section-head"><p class="kicker" data-i18n-key="portfolioKicker">Archivo seleccionado</p><h2 data-i18n-key="portfolioHeading">Portafolio</h2><p class="muted" data-i18n-key="portfolioDescription">Una curaduría de luz natural, momentos genuinos y dirección editorial en cada celebración.</p></div><div class="filter-bar" role="group" aria-label="Filtrar portafolio por categoría"><button type="button" class="filter-btn is-active" data-filter="Todo" aria-pressed="true">Todo <span class="filter-count">09</span></button><button type="button" class="filter-btn" data-filter="Bodas" aria-pressed="false">Bodas <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="XV Años" aria-pressed="false">XV Años <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial <span class="filter-count">03</span></button></div><div class="portfolio-grid grid-asymmetric">
       <article class="card card-style-bordered card-wide" data-category="Bodas" data-media-type="photo" data-title="Sofía &amp; Alejandro" data-meta="Bodas · Hacienda La Labor, Jalisco · 2026" data-img="./assets/sofia-alejandro-9ffa0c3b.webp" tabindex="0" role="button" aria-label="Abrir fotografía Sofía &amp; Alejandro">
         <div class="card-media">
           <img class="imag-lazy-img" src="./assets/sofia-alejandro-9ffa0c3b.webp" alt="Sofía &amp; Alejandro" loading="lazy" decoding="async" style="object-position:62% center;background-image:url('data:image/webp;base64,UklGRhQDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggJgEAALAFAJ0BKhwAEwA+3WKoTiilo6IwGAgBEBuJZgCw8AgOTMMM/6EHgwTSAITOrS2Vj7ccB346gADNw0fgUlZPBBHXtJpzPyjAVhx+aM0GZfmC8UDQnLO4veapguUUFr//eL1C+iSfuMp2rPBLKy+wD1czwON54wwICR0fsZDt+je9l3TfKgOsedH7QcJMMzrQlzQBPBa9szQ5MdoX34DVWC5J3pOJwfuPrAOalt31csMI1VyGMzri48sGckm/1OH9xmwimqJmZed54qTBebgNRaFJNSFqRlCPkgXbamJxd8+lpdAn+Qw7/0AwH7t+3ziN7Jfj4gCD33JCywnYYF5C9ulAEpCCx79sIGjPyQkgoU+VAePML19B7WGB5oEdEB25nJruLpAAAA==');background-size:cover;background-position:62% center;" />
@@ -332,7 +394,10 @@
     
     
     
-    <section id="servicios"><div class="container"><div class="section-head"><p class="kicker">Coberturas y producción</p><h2>Servicios diseñados para perdurar</h2><p class="muted">Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal.</p></div><div class="services-grid services-grid2">
+    
+    
+    
+    <section id="servicios"><div class="container"><div class="section-head"><p class="kicker" data-i18n-key="servicesKicker">Coberturas y producción</p><h2 data-i18n-key="servicesHeading">Servicios diseñados para perdurar</h2><p class="muted" data-i18n-key="servicesDescription">Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal.</p></div><div class="services-grid services-grid2">
       <article class="service-card card-style-bordered">
         <span class="service-num">01.</span>
         <h3>Bodas</h3>
@@ -364,7 +429,7 @@
         <p class="muted">Logística ágil para bodas y sesiones en playas, haciendas y ciudades de Norteamérica.</p>
         <a class="link-cta" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20planeamos%20un%20evento%20de%20destino%20y%20nos%20gustar%C3%ADa%20consultar%20disponibilidad." target="_blank" rel="noopener noreferrer">Consultar disponibilidad ↗</a>
       </article></div></div></section>
-    <section id="invitaciones"><div class="container invitations-box"><p class="kicker">Invitaciones Web Interactivas</p><h2>La primera impresión de tu evento, diseñada como una pieza editorial.</h2><p class="muted">Complementa tu fotografía y video con una invitación digital interactiva, rápida y elegante para compartir fácilmente con invitados en México y Estados Unidos.</p><div class="actions"><a class="btn-primary" href="https://eventos.imag.com.mx/fatima-jose" target="_blank" rel="noopener noreferrer">Ver ejemplo en vivo</a><a class="btn-outline" data-imag-track="whatsapp" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20interesa%20cotizar%20una%20Invitaci%C3%B3n%20Digital%20Interactiva%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Pedir mi invitación</a></div></div></section>
+    <section id="invitaciones"><div class="container invitations-box"><p class="kicker" data-i18n-key="invitationsKicker">Invitaciones Web Interactivas</p><h2 data-i18n-key="invitationsHeading">La primera impresión de tu evento, diseñada como una pieza editorial.</h2><p class="muted" data-i18n-key="invitationsDescription">Complementa tu fotografía y video con una invitación digital interactiva, rápida y elegante para compartir fácilmente con invitados en México y Estados Unidos.</p><div class="actions"><a class="btn-primary" href="https://eventos.imag.com.mx/fatima-jose" target="_blank" rel="noopener noreferrer">Ver ejemplo en vivo</a><a class="btn-outline" data-imag-track="whatsapp" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20interesa%20cotizar%20una%20Invitaci%C3%B3n%20Digital%20Interactiva%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Pedir mi invitación</a></div></div></section>
   </main>
   <div id="imag-lightbox" class="imag-lightbox" role="dialog" aria-modal="true" aria-label="Visor editorial">
     <button type="button" class="imag-lightbox-close" aria-label="Cerrar visor">✕</button>
@@ -374,13 +439,53 @@
       <p id="imag-lightbox-desc"></p>
     </div>
   </div>
+  <div id="imag-quote-modal" class="imag-quote-modal" role="dialog" aria-modal="true" aria-labelledby="imag-quote-title" data-wa-number="3481237148" data-studio-name="IMAG">
+    <div class="imag-quote-dialog">
+      <div class="imag-quote-head">
+        <div>
+          <p class="kicker" style="margin-bottom:0.35rem">Disponibilidad y Cotización</p>
+          <h3 id="imag-quote-title">Cuéntanos sobre tu evento</h3>
+        </div>
+        <button type="button" class="imag-quote-close" aria-label="Cerrar cotizador">✕</button>
+      </div>
+      <p class="muted" style="font-size:0.85rem;margin-top:0">Completa estos 4 datos y abre WhatsApp con tu solicitud lista para responderte disponibilidad y tarifa.</p>
+      <div class="imag-quote-fields">
+        <div>
+          <span class="imag-quote-label">1. Tipo de evento</span>
+          <div class="imag-quote-chips" id="imag-q-events">
+            <button type="button" class="imag-quote-chip is-active" data-quote-event="Boda">Boda</button><button type="button" class="imag-quote-chip" data-quote-event="XV Años">XV Años</button><button type="button" class="imag-quote-chip" data-quote-event="Sesión">Sesión</button><button type="button" class="imag-quote-chip" data-quote-event="Otro">Otro</button>
+          </div>
+        </div>
+        <div class="imag-quote-two">
+          <div>
+            <label for="imag-q-date" class="imag-quote-label">2. Fecha tentativa</label>
+            <input id="imag-q-date" type="date" class="imag-quote-input" />
+          </div>
+          <div>
+            <label for="imag-q-city" class="imag-quote-label">3. Ciudad del evento</label>
+            <input id="imag-q-city" type="text" placeholder="Ej. Guadalajara, Jalisco" class="imag-quote-input" />
+          </div>
+        </div>
+        <div>
+          <span class="imag-quote-label">4. Servicios de interés</span>
+          <div class="imag-quote-chips" id="imag-q-services">
+            <button type="button" class="imag-quote-chip is-active" data-quote-service="Foto">Foto</button><button type="button" class="imag-quote-chip" data-quote-service="Video">Video</button><button type="button" class="imag-quote-chip" data-quote-service="Drone">Drone</button><button type="button" class="imag-quote-chip" data-quote-service="Invitación Digital">Invitación Digital</button>
+          </div>
+        </div>
+      </div>
+      <div class="imag-quote-actions">
+        <a id="imag-q-submit" class="btn-primary" style="width:100%;text-align:center" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Enviar cotización por WhatsApp ↗</a>
+      </div>
+    </div>
+  </div>
+  
   <footer id="contacto">
     <div class="container">
-      <p class="kicker">Agenda 2026 — 2027</p>
-      <h2>¿Tienes una fecha especial en puerta? Platiquemos sobre tu evento.</h2>
-      <p class="muted" style="margin-top:1rem">Compártenos la fecha, ciudad y el tipo de celebración. Respondemos personalmente con disponibilidad y propuestas a medida.</p>
+      <p class="kicker" data-i18n-key="contactKicker">Agenda 2026 — 2027</p>
+      <h2 data-i18n-key="contactHeading">¿Tienes una fecha especial en puerta? Platiquemos sobre tu evento.</h2>
+      <p class="muted" style="margin-top:1rem" data-i18n-key="contactDescription">Compártenos la fecha, ciudad y el tipo de celebración. Respondemos personalmente con disponibilidad y propuestas a medida.</p>
       <div class="actions" style="justify-content:center">
-        <a class="btn-primary" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+        <a class="btn-primary" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer"><span data-i18n-key="contactCta">Cotizar por WhatsApp</span></a>
       </div>
       <div class="footer-local-meta">
         <span>Horario: Lun–Sáb 10:00–19:00</span>
@@ -573,6 +678,117 @@
           baRange.addEventListener('input', updateSplit);
           baRange.addEventListener('change', updateSplit);
         }
+      }
+
+      var quoteModalEl = document.getElementById('imag-quote-modal');
+      if (quoteModalEl) {
+        var waNum = quoteModalEl.getAttribute('data-wa-number') || '';
+        var stName = quoteModalEl.getAttribute('data-studio-name') || 'IMAG';
+        var qDate = document.getElementById('imag-q-date');
+        var qCity = document.getElementById('imag-q-city');
+        var qSubmit = document.getElementById('imag-q-submit');
+        var eventChips = quoteModalEl.querySelectorAll('[data-quote-event]');
+        var serviceChips = quoteModalEl.querySelectorAll('[data-quote-service]');
+        var syncQuoteHref = function(){
+          if (!qSubmit) return;
+          var activeEvt = quoteModalEl.querySelector('[data-quote-event].is-active');
+          var evtName = activeEvt ? (activeEvt.getAttribute('data-quote-event') || 'Boda') : 'Boda';
+          var chosenServices = [];
+          serviceChips.forEach(function(ch){
+            if (ch.classList.contains('is-active')) {
+              chosenServices.push(ch.getAttribute('data-quote-service') || ch.textContent || '');
+            }
+          });
+          var dt = qDate && qDate.value ? qDate.value : 'Por definir';
+          var ct = qCity && qCity.value && qCity.value.trim() ? qCity.value.trim() : 'Por confirmar';
+          var sv = chosenServices.length ? chosenServices.join(', ') : 'Foto';
+          var msg = 'Hola ' + stName + ', me gustaría cotizar disponibilidad para mi evento:\n• Tipo de evento: ' + evtName + '\n• Fecha tentativa: ' + dt + '\n• Ciudad: ' + ct + '\n• Servicios de interés: ' + sv;
+          qSubmit.href = 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(msg);
+        };
+        eventChips.forEach(function(chip){
+          chip.addEventListener('click', function(){
+            eventChips.forEach(function(c){ c.classList.remove('is-active'); });
+            chip.classList.add('is-active');
+            syncQuoteHref();
+          });
+        });
+        serviceChips.forEach(function(chip){
+          chip.addEventListener('click', function(){
+            chip.classList.toggle('is-active');
+            syncQuoteHref();
+          });
+        });
+        if (qDate) qDate.addEventListener('input', syncQuoteHref);
+        if (qCity) qCity.addEventListener('input', syncQuoteHref);
+        syncQuoteHref();
+        var closeQuote = function(){ quoteModalEl.classList.remove('is-open'); };
+        var qCloseBtn = quoteModalEl.querySelector('.imag-quote-close');
+        if (qCloseBtn) qCloseBtn.addEventListener('click', closeQuote);
+        quoteModalEl.addEventListener('click', function(e){ if (e.target === quoteModalEl) closeQuote(); });
+        document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeQuote(); });
+        document.querySelectorAll('[data-imag-quote-trigger]').forEach(function(trig){
+          trig.addEventListener('click', function(e){
+            e.preventDefault();
+            quoteModalEl.classList.add('is-open');
+          });
+        });
+      }
+
+      var reviewSlides = document.querySelectorAll('.review-slide');
+      var reviewDots = document.querySelectorAll('[data-review-dot]');
+      if (reviewSlides.length > 1) {
+        var reviewIndex = 0;
+        var showReview = function(nextIdx){
+          reviewIndex = (nextIdx + reviewSlides.length) % reviewSlides.length;
+          reviewSlides.forEach(function(s, i){ s.classList.toggle('is-active', i === reviewIndex); });
+          reviewDots.forEach(function(d, i){ d.classList.toggle('is-active', i === reviewIndex); });
+        };
+        document.querySelectorAll('[data-review-nav]').forEach(function(btn){
+          btn.addEventListener('click', function(){
+            showReview(reviewIndex + Number(btn.getAttribute('data-review-nav') || 1));
+          });
+        });
+        reviewDots.forEach(function(dot){
+          dot.addEventListener('click', function(){
+            showReview(Number(dot.getAttribute('data-review-dot') || 0));
+          });
+        });
+      }
+
+      document.querySelectorAll('.faq-trigger').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var panel = btn.nextElementSibling;
+          if (!panel) return;
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          panel.classList.toggle('is-open', !expanded);
+          var ic = btn.querySelector('.faq-icon');
+          if (ic) ic.textContent = expanded ? '+' : '−';
+        });
+      });
+
+      var langBtn = document.getElementById('imag-lang-toggle');
+      var i18nEl = document.getElementById('imag-i18n-data');
+      if (langBtn && i18nEl) {
+        try {
+          var dict = JSON.parse(i18nEl.textContent || '{}');
+          var applyLang = function(lang){
+            var pack = dict[lang] || dict.es || {};
+            document.documentElement.lang = lang;
+            langBtn.setAttribute('data-lang', lang);
+            langBtn.textContent = lang === 'en' ? 'EN · ES' : 'ES · EN';
+            document.querySelectorAll('[data-i18n-key]').forEach(function(node){
+              var key = node.getAttribute('data-i18n-key');
+              if (key && typeof pack[key] === 'string' && pack[key].trim()) {
+                node.textContent = pack[key];
+              }
+            });
+          };
+          langBtn.addEventListener('click', function(){
+            var cur = langBtn.getAttribute('data-lang') === 'en' ? 'en' : 'es';
+            applyLang(cur === 'en' ? 'es' : 'en');
+          });
+        } catch (_err) {}
       }
     })();
   </script>
