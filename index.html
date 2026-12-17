@@ -4,10 +4,42 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IMAG — Fotografía y Video Editorial</title>
+  <meta name="description" content="Bodas, XV Años y sesiones de estudio en México y Estados Unidos." />
+  <meta name="keywords" content="fotografía de bodas, XV años, fotografía editorial, video cinematográfico, Jalisco, México" />
   <link rel="canonical" href="https://imag.com.mx" />
   <meta property="og:url" content="https://imag.com.mx" />
   <meta property="og:title" content="IMAG — Fotografía y Video Editorial" />
+  <meta property="og:description" content="Bodas, XV Años y sesiones de estudio en México y Estados Unidos." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://imag.com.mx/assets/portada-347f406a.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IMAG — Fotografía y Video Editorial" />
+  <meta name="twitter:description" content="Bodas, XV Años y sesiones de estudio en México y Estados Unidos." />
+  <meta name="twitter:image" content="https://imag.com.mx/assets/portada-347f406a.webp" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "LocalBusiness",
+    "ProfessionalService"
+  ],
+  "name": "IMAG",
+  "description": "Bodas, XV Años y sesiones de estudio en México y Estados Unidos.",
+  "url": "https://imag.com.mx",
+  "image": "https://imag.com.mx/assets/portada-347f406a.webp",
+  "telephone": "+3481237148",
+  "email": "jicsa2@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Jalisco, México • Disponible en México y EE. UU.",
+    "addressCountry": "MX"
+  },
+  "openingHours": "Lun–Sáb 10:00–19:00",
+  "sameAs": [
+    "https://www.instagram.com/imag_photography/",
+    "https://www.facebook.com/imag.com.mx"
+  ]
+}</script>
+  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -115,6 +147,19 @@
     .ba-divider { position: absolute; top: 0; bottom: 0; left: var(--split); transform: translateX(-50%); width: 1px; background: rgba(245,245,240,0.88); z-index: 4; display: flex; align-items: center; justify-content: center; pointer-events: none; }
     .ba-handle { width: 42px; height: 42px; border-radius: 999px; background: rgba(10,10,10,0.88); border: 1px solid var(--accent); color: #F5F5F0; display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; }
     .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 5; }
+    .ig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.85rem; margin-top: 2.25rem; }
+    .ig-tile { position: relative; display: block; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    .ig-tile:hover { border-color: var(--accent); }
+    .ig-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+    .ig-tile:hover img { transform: scale(1.04); }
+    .ig-tile-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,10,10,0.85), rgba(10,10,10,0.12) 55%, transparent); opacity: 0; transition: opacity 0.25s ease; display: flex; flex-direction: column; justify-content: flex-end; padding: 1rem; color: #F5F5F0; }
+    .ig-tile:hover .ig-tile-overlay, .ig-tile:focus-visible .ig-tile-overlay { opacity: 1; }
+    .ig-tile-platform { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+    .ig-tile-cap { font-size: 0.82rem; margin-top: 0.25rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .footer-local-meta { margin-top: 1.35rem; display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--muted); }
+    .footer-local-meta a { color: var(--accent); }
+    .footer-map-wrap { margin: 2rem auto 0; max-width: 720px; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+    .footer-map-wrap iframe { width: 100%; height: 260px; border: 0; display: block; }
     .imag-lightbox { position: fixed; inset: 0; z-index: 60; background: rgba(10,10,10,0.95); display: none; flex-direction: column; align-items: center; justify-content: center; padding: 1.5rem; }
     .imag-lightbox.is-open { display: flex; }
     .imag-lightbox-close { position: absolute; top: 1.25rem; right: 1.25rem; width: 44px; height: 44px; border: 1px solid #333; background: #0A0A0A; color: #F5F5F0; font-size: 1.25rem; cursor: pointer; }
@@ -153,6 +198,7 @@
       .hero-media img { height: 380px; }
       section { padding: 4rem 1.25rem; }
       .grid-columns3, .grid-editorial2, .grid-asymmetric, .services-grid2, .services-grid4 { grid-template-columns: 1fr; }
+      .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
       .grid-asymmetric .card-wide { grid-column: span 1; }
       .reel-card { flex: 0 0 76vw; }
     }
@@ -168,7 +214,7 @@
       <a href="#invitaciones">Invitaciones Digitales</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <a class="btn-outline" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar fecha</a>
+    <a class="btn-outline" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar fecha</a>
   </header>
   <main>
     <section id="inicio" class="hero hero-full hero-left">
@@ -179,7 +225,7 @@
         <h1>Historias reales, capturadas con luz natural y estética atemporal.</h1>
         <p class="sub">Bodas, XV Años y sesiones de estudio en México y Estados Unidos.</p>
         <div class="actions">
-          <a class="btn-primary" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+          <a class="btn-primary" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
           <a class="btn-outline hero-btn-outline" href="#portafolio">Ver Portafolio</a>
         </div>
       </div>
@@ -285,6 +331,7 @@
       </article></div></div></section>
     
     
+    
     <section id="servicios"><div class="container"><div class="section-head"><p class="kicker">Coberturas y producción</p><h2>Servicios diseñados para perdurar</h2><p class="muted">Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal.</p></div><div class="services-grid services-grid2">
       <article class="service-card card-style-bordered">
         <span class="service-num">01.</span>
@@ -317,7 +364,7 @@
         <p class="muted">Logística ágil para bodas y sesiones en playas, haciendas y ciudades de Norteamérica.</p>
         <a class="link-cta" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20planeamos%20un%20evento%20de%20destino%20y%20nos%20gustar%C3%ADa%20consultar%20disponibilidad." target="_blank" rel="noopener noreferrer">Consultar disponibilidad ↗</a>
       </article></div></div></section>
-    <section id="invitaciones"><div class="container invitations-box"><p class="kicker">Invitaciones Web Interactivas</p><h2>La primera impresión de tu evento, diseñada como una pieza editorial.</h2><p class="muted">Complementa tu fotografía y video con una invitación digital interactiva, rápida y elegante para compartir fácilmente con invitados en México y Estados Unidos.</p><div class="actions"><a class="btn-primary" href="https://eventos.imag.com.mx/fatima-jose" target="_blank" rel="noopener noreferrer">Ver ejemplo en vivo</a><a class="btn-outline" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20interesa%20cotizar%20una%20Invitaci%C3%B3n%20Digital%20Interactiva%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Pedir mi invitación</a></div></div></section>
+    <section id="invitaciones"><div class="container invitations-box"><p class="kicker">Invitaciones Web Interactivas</p><h2>La primera impresión de tu evento, diseñada como una pieza editorial.</h2><p class="muted">Complementa tu fotografía y video con una invitación digital interactiva, rápida y elegante para compartir fácilmente con invitados en México y Estados Unidos.</p><div class="actions"><a class="btn-primary" href="https://eventos.imag.com.mx/fatima-jose" target="_blank" rel="noopener noreferrer">Ver ejemplo en vivo</a><a class="btn-outline" data-imag-track="whatsapp" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20interesa%20cotizar%20una%20Invitaci%C3%B3n%20Digital%20Interactiva%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Pedir mi invitación</a></div></div></section>
   </main>
   <div id="imag-lightbox" class="imag-lightbox" role="dialog" aria-modal="true" aria-label="Visor editorial">
     <button type="button" class="imag-lightbox-close" aria-label="Cerrar visor">✕</button>
@@ -333,8 +380,13 @@
       <h2>¿Tienes una fecha especial en puerta? Platiquemos sobre tu evento.</h2>
       <p class="muted" style="margin-top:1rem">Compártenos la fecha, ciudad y el tipo de celebración. Respondemos personalmente con disponibilidad y propuestas a medida.</p>
       <div class="actions" style="justify-content:center">
-        <a class="btn-primary" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
+        <a class="btn-primary" data-imag-track="quote" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
       </div>
+      <div class="footer-local-meta">
+        <span>Horario: Lun–Sáb 10:00–19:00</span>
+        
+      </div>
+      
       <div class="footer-socials">
         <a href="https://www.instagram.com/imag_photography/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.facebook.com/imag.com.mx" target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -346,7 +398,7 @@
       </div>
     </div>
   </footer>
-  <a class="floating-wa" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp">WhatsApp ↗</a>
+  <a class="floating-wa" data-imag-track="whatsapp" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp">WhatsApp ↗</a>
   <script>
     (function(){
       var imgs = document.querySelectorAll('img.imag-lazy-img');
