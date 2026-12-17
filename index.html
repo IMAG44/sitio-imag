@@ -13,20 +13,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #070708;
-      --surface: #121214;
-      --text: #F4F4F5;
-      --muted: #9D9DA6;
-      --accent: #D4D4D8;
-      --accent-ink: #070708;
-      --border: #27272A;
+      --bg: #0A0A0A;
+      --surface: #141414;
+      --text: #F5F5F0;
+      --muted: #A1A1AA;
+      --accent: #C8A97E;
+      --accent-ink: #0A0A0A;
+      --border: #262626;
       --radius: 0px;
-      --font-display: "Bodoni Moda", Georgia, serif;
-      --font-body: "DM Sans", system-ui, sans-serif;
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
       --heading-weight: 300;
       --heading-style: normal;
       --heading-transform: none;
-      --heading-tracking: -0.02em;
+      --heading-tracking: -0.01em;
       --hero-title-size: clamp(2.4rem, 5.2vw, 4.35rem);
       --section-title-size: clamp(2.15rem, 3.8vw, 3.1rem);
       --card-shadow: none;
@@ -43,8 +43,8 @@
     .btn-outline { display: inline-block; border: 1px solid var(--border); color: var(--text); padding: 0.85rem 1.75rem; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; border-radius: var(--radius); }
     .container { max-width: 1200px; margin: 0 auto; width: 100%; }
     .kicker { color: var(--accent); font-size: 0.75rem; letter-spacing: 0.24em; text-transform: uppercase; margin-bottom: 1rem; }
-    .hero-full { min-height: 92vh; position: relative; overflow: hidden; display: flex; align-items: center; padding: 5rem 2rem; background-size: cover; background-position: 50% 50%; background-image: linear-gradient(180deg, rgba(10,10,10,0.62), rgba(10,10,10,0.48) 50%, rgba(10,10,10,0.85)), url('./assets/portada-7fc190e7.webp'); color: #F5F5F0; }
-    .hero-full-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10,10,10,0.62), rgba(10,10,10,0.48) 50%, rgba(10,10,10,0.85)); pointer-events: none; }
+    .hero-full { min-height: 92vh; position: relative; overflow: hidden; display: flex; align-items: center; padding: 5rem 2rem; background-size: cover; background-position: 66% center; background-image: linear-gradient(90deg, rgba(10,10,10,0.88), rgba(10,10,10,0.42)), url('./assets/portada-347f406a.webp'); color: #F5F5F0; }
+    .hero-full-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(10,10,10,0.88), rgba(10,10,10,0.42)); pointer-events: none; }
     .hero-full-content { position: relative; z-index: 2; }
     .hero-video-layer { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
     .hero-video-layer video { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.7s ease; }
@@ -158,7 +158,7 @@
     }
   </style>
 </head>
-<body data-template-id="imag-043">
+<body data-template-id="imag-001">
   <header>
     <a class="brand" href="#inicio">IMAG</a>
     <nav>
@@ -171,7 +171,7 @@
     <a class="btn-outline" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20disponibilidad%20para%20mi%20evento." target="_blank" rel="noopener noreferrer">Cotizar fecha</a>
   </header>
   <main>
-    <section id="inicio" class="hero hero-full hero-center">
+    <section id="inicio" class="hero hero-full hero-left">
       
       <div class="hero-full-scrim" aria-hidden="true"></div>
       <div class="container hero-full-content">
@@ -184,32 +184,10 @@
         </div>
       </div>
     </section>
-    <section id="portafolio"><div class="container"><div class="section-head align-center"><p class="kicker">Archivo seleccionado</p><h2>Portafolio</h2><p class="muted">Una curaduría de luz natural, momentos genuinos y dirección editorial en cada celebración.</p></div><div class="filter-bar" role="group" aria-label="Filtrar portafolio por categoría"><button type="button" class="filter-btn is-active" data-filter="Todo" aria-pressed="true">Todo <span class="filter-count">11</span></button><button type="button" class="filter-btn" data-filter="Bodas" aria-pressed="false">Bodas <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="XV Años" aria-pressed="false">XV Años <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="Video / Drone" aria-pressed="false">Video / Drone <span class="filter-count">02</span></button></div><div class="portfolio-grid grid-editorial2">
-      <article class="card card-style-minimal" data-category="Video / Drone" data-media-type="video" data-video-provider="youtube" data-video-src="https://www.youtube-nocookie.com/embed/9svbUkbtf5w?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-title="Highlight Film Editorial" data-meta="Video / Drone · Jalisco, México · 2026" data-img="https://i.ytimg.com/vi/9svbUkbtf5w/hqdefault.jpg" tabindex="0" role="button" aria-label="Reproducir video Highlight Film Editorial">
+    <section id="portafolio"><div class="container"><div class="section-head"><p class="kicker">Archivo seleccionado</p><h2>Portafolio</h2><p class="muted">Una curaduría de luz natural, momentos genuinos y dirección editorial en cada celebración.</p></div><div class="filter-bar" role="group" aria-label="Filtrar portafolio por categoría"><button type="button" class="filter-btn is-active" data-filter="Todo" aria-pressed="true">Todo <span class="filter-count">09</span></button><button type="button" class="filter-btn" data-filter="Bodas" aria-pressed="false">Bodas <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="XV Años" aria-pressed="false">XV Años <span class="filter-count">03</span></button><button type="button" class="filter-btn" data-filter="Editorial" aria-pressed="false">Editorial <span class="filter-count">03</span></button></div><div class="portfolio-grid grid-asymmetric">
+      <article class="card card-style-bordered card-wide" data-category="Bodas" data-media-type="photo" data-title="Sofía &amp; Alejandro" data-meta="Bodas · Hacienda La Labor, Jalisco · 2026" data-img="./assets/sofia-alejandro-9ffa0c3b.webp" tabindex="0" role="button" aria-label="Abrir fotografía Sofía &amp; Alejandro">
         <div class="card-media">
-          <img class="imag-lazy-img" src="https://i.ytimg.com/vi/9svbUkbtf5w/hqdefault.jpg" alt="Highlight Film Editorial" loading="lazy" decoding="async" style="object-position:50% 50%;" />
-          <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="8,5 19,12 8,19"></polygon></svg></span>
-        </div>
-        <div class="card-caption">
-          <h3>Highlight Film Editorial</h3>
-          <p>Film · Video / Drone · Jalisco, México · 2026</p>
-        </div>
-      </article>
-
-      <article class="card card-style-minimal" data-category="Video / Drone" data-media-type="video" data-video-provider="youtube" data-video-src="https://www.youtube-nocookie.com/embed/1QA22QcF8s0?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" data-title="Highlight Film Editorial" data-meta="Video / Drone · Jalisco, México · 2026" data-img="https://i.ytimg.com/vi/1QA22QcF8s0/hqdefault.jpg" tabindex="0" role="button" aria-label="Reproducir video Highlight Film Editorial">
-        <div class="card-media">
-          <img class="imag-lazy-img" src="https://i.ytimg.com/vi/1QA22QcF8s0/hqdefault.jpg" alt="Highlight Film Editorial" loading="lazy" decoding="async" style="object-position:50% 50%;" />
-          <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="8,5 19,12 8,19"></polygon></svg></span>
-        </div>
-        <div class="card-caption">
-          <h3>Highlight Film Editorial</h3>
-          <p>Film · Video / Drone · Jalisco, México · 2026</p>
-        </div>
-      </article>
-
-      <article class="card card-style-minimal" data-category="Bodas" data-media-type="photo" data-title="Sofía &amp; Alejandro" data-meta="Bodas · Hacienda La Labor, Jalisco · 2026" data-img="./assets/sofia-alejandro-cd8d9f06.webp" tabindex="0" role="button" aria-label="Abrir fotografía Sofía &amp; Alejandro">
-        <div class="card-media">
-          <img class="imag-lazy-img" src="./assets/sofia-alejandro-cd8d9f06.webp" alt="Sofía &amp; Alejandro" loading="lazy" decoding="async" style="object-position:50% 50%;background-image:url('data:image/webp;base64,UklGRhgDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggKgEAADAGAJ0BKhwAEwA+3WKoTiilo6IwGAgBEBuJZgCdM1dv/i1rzVlqJ6fYeJPfND9+1VJSzNWv2gVnpAAAzdrfJoWdIdnXY8R3bTvN2LJP9x70fX5iQ4F2XasY2TdU0r/A7S6392CPTDB4cZGxSa6JdZhJYcElN8Y5ykbmnjeo5LxbzNVHbXbFuJSoLTers1vDNGS+oSdfGvS5wtP/a9CVlb/xMJT0McfVlDcX9oQ+nXmpW5lnt0IcXYiKlsg0dVsIaeof3EviBb2xG96wjsoX3yvnJcLAfG7AZu8imp6aEJMYdhVfnPOcmcc1DI/TIXvg356YvpUO+Rzg/5wgAWABL48K3ei+c+dILEE0O0cMJ2KD3j6e3CAAYv9TpImURDtKGhSpR3bnxNXQAAA=');background-size:cover;background-position:50% 50%;" />
+          <img class="imag-lazy-img" src="./assets/sofia-alejandro-9ffa0c3b.webp" alt="Sofía &amp; Alejandro" loading="lazy" decoding="async" style="object-position:62% center;background-image:url('data:image/webp;base64,UklGRhQDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggJgEAALAFAJ0BKhwAEwA+3WKoTiilo6IwGAgBEBuJZgCw8AgOTMMM/6EHgwTSAITOrS2Vj7ccB346gADNw0fgUlZPBBHXtJpzPyjAVhx+aM0GZfmC8UDQnLO4veapguUUFr//eL1C+iSfuMp2rPBLKy+wD1czwON54wwICR0fsZDt+je9l3TfKgOsedH7QcJMMzrQlzQBPBa9szQ5MdoX34DVWC5J3pOJwfuPrAOalt31csMI1VyGMzri48sGckm/1OH9xmwimqJmZed54qTBebgNRaFJNSFqRlCPkgXbamJxd8+lpdAn+Qw7/0AwH7t+3ziN7Jfj4gCD33JCywnYYF5C9ulAEpCCx79sIGjPyQkgoU+VAePML19B7WGB5oEdEB25nJruLpAAAA==');background-size:cover;background-position:62% center;" />
           
         </div>
         <div class="card-caption">
@@ -218,9 +196,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="XV Años" data-media-type="photo" data-title="Isabella — Alta Costura" data-meta="XV Años · Centro Histórico, Guadalajara · 2026" data-img="./assets/isabella-alta-costura-eb164e2b.webp" tabindex="0" role="button" aria-label="Abrir fotografía Isabella — Alta Costura">
+      <article class="card card-style-bordered card-tall" data-category="XV Años" data-media-type="photo" data-title="Isabella — Alta Costura" data-meta="XV Años · Centro Histórico, Guadalajara · 2026" data-img="./assets/isabella-alta-costura-13eb23f7.webp" tabindex="0" role="button" aria-label="Abrir fotografía Isabella — Alta Costura">
         <div class="card-media">
-          <img class="imag-lazy-img imag-mono" src="./assets/isabella-alta-costura-eb164e2b.webp" alt="Isabella — Alta Costura" loading="lazy" decoding="async" style="object-position:50% 22%;background-image:url('data:image/webp;base64,UklGRvwCAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggDgEAAFAFAJ0BKhwAEwA+3WSoT6ilI6IoCqkQG4lAGJtAIxcYIoLNkagsNdC+TGgMDA/mFUKuoAD5C0Rf5GEer16MmAiH3Pi7RoGCqbdYXG+aVBSlKsqG0YuD3SMj7KbtGzYWA83SKz58CLoXwEC/J4SskG3OtE2zA+LBDCPXnCXSTPz2tVBR+bJ1xYKZGQaSOG71K4v53fibtqera3/i/dsTtVIrEoqOwtk/8evmfVh2xRz9yPAujeJp8BuYByfp2wKmqfo97pPHJJuGfr0OEDv/Xyx5p5jMXSuTxX2vNP0ZyWWEurQyk37J8Q3fjj8fov7xMO1exOrGsvZZmi2Fr2zLuZSKojHebDF84l/GmGAAAA==');background-size:cover;background-position:50% 22%;" />
+          <img class="imag-lazy-img" src="./assets/isabella-alta-costura-13eb23f7.webp" alt="Isabella — Alta Costura" loading="lazy" decoding="async" style="object-position:center 22%;background-image:url('data:image/webp;base64,UklGRgQDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggFgEAAFAFAJ0BKhwAEwA+3WSoT6ilo6IoCqkQG4lAGKFQBLPgif3qRnqImwunvLDGwkoYb7GdAAD5C0UL+3XwTEVYHOfn2kaNAOsBI5WU9qLNw8oLe3NaWfgIUGmMRtKf720xB10UtSz58B1fp4VDtyW/ZYvvpJM29yGAfx2xsx63xzOfO0HkjYv4wBYIkpI1xYJGjzKQe96LvfnnxY//8s0+1kwK0nnHuLZgdrpr+iM4Q89R2aHOWQZ+TT4EoGNVW8MA/L8VHA2ZgbjXsqbqQMTsP1SHe252lNNb5oRktjBdPoodo5sShjUanEEn3oe5qVjSjvXGKxmgVwlbP260CpVwDCDkTYFL/ZDYJGO6CxYUQ4ggSGqXAAAA');background-size:cover;background-position:center 22%;" />
           
         </div>
         <div class="card-caption">
@@ -229,9 +207,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="Editorial" data-media-type="photo" data-title="Retrato en Claroscuro" data-meta="Editorial · Estudio IMAG, Jalisco · 2026" data-img="./assets/retrato-en-claroscuro-348960bb.webp" tabindex="0" role="button" aria-label="Abrir fotografía Retrato en Claroscuro">
+      <article class="card card-style-bordered card-tall" data-category="Editorial" data-media-type="photo" data-title="Retrato en Claroscuro" data-meta="Editorial · Estudio IMAG, Jalisco · 2026" data-img="./assets/retrato-en-claroscuro-2dc826e8.webp" tabindex="0" role="button" aria-label="Abrir fotografía Retrato en Claroscuro">
         <div class="card-media">
-          <img class="imag-lazy-img" src="./assets/retrato-en-claroscuro-348960bb.webp" alt="Retrato en Claroscuro" loading="lazy" decoding="async" style="object-position:center 18%;background-image:url('data:image/webp;base64,UklGRioDAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggPAEAANAHAJ0BKhwAKgA+3WKtUCilJCKlazEQG4ljAKwzk+cBw194MYbzkKgHlAewAmaJ+ldv9DJQz3cS8LqWv80CSDV17f9eL5GgAP3MQi/HeeNIbSaeeJaoivo5lAFQoYFmxo2f6OJTNy91c78dZleNgX13TDZUxoymaplIobTFUvacS1PeDFHeukrEsaJtBKvhdPBv6QoyQHtpD13iQQXl+keKnjjVtgQAwBeubjIABKxQxZffrhODCThFqZ9PK45neoV6Tj3L22kOiCf+DOuDeoxnMMZwTaVvJg+u/92bkP5Y1U/5FOH9Is8krSoxe/y8a6a8+znEp36T+l9al5mMdQb2o0L/m+CPeX3CCnn4EwNv+36PxTr0Hqnsa5wc9cg79nP7E1tZ5RaDrtSHHO+0CpDg+VX1417iri824AA=');background-size:cover;background-position:center 18%;" />
+          <img class="imag-lazy-img" src="./assets/retrato-en-claroscuro-2dc826e8.webp" alt="Retrato en Claroscuro" loading="lazy" decoding="async" style="object-position:center 18%;background-image:url('data:image/webp;base64,UklGRioDAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggPAEAANAHAJ0BKhwAKgA+3WKtUCilJCKlazEQG4ljAKwzk+cBw194MYbzkKgHlAewAmaJ+ldv9DJQz3cS8LqWv80CSDV17f9eL5GgAP3MQi/HeeNIbSaeeJaoivo5lAFQoYFmxo2f6OJTNy91c78dZleNgX13TDZUxoymaplIobTFUvacS1PeDFHeukrEsaJtBKvhdPBv6QoyQHtpD13iQQXl+keKnjjVtgQAwBeubjIABKxQxZffrhODCThFqZ9PK45neoV6Tj3L22kOiCf+DOuDeoxnMMZwTaVvJg+u/92bkP5Y1U/5FOH9Is8krSoxe/y8a6a8+znEp36T+l9al5mMdQb2o0L/m+CPeX3CCnn4EwNv+36PxTr0Hqnsa5wc9cg79nP7E1tZ5RaDrtSHHO+0CpDg+VX1417iri824AA=');background-size:cover;background-position:center 18%;" />
           
         </div>
         <div class="card-caption">
@@ -240,9 +218,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="Bodas" data-media-type="photo" data-title="Valeria &amp; Mateo" data-meta="Bodas · Noche de Velas, Zapopan · 2026" data-img="./assets/valeria-mateo-616c7084.webp" tabindex="0" role="button" aria-label="Abrir fotografía Valeria &amp; Mateo">
+      <article class="card card-style-bordered" data-category="Bodas" data-media-type="photo" data-title="Valeria &amp; Mateo" data-meta="Bodas · Noche de Velas, Zapopan · 2026" data-img="./assets/valeria-mateo-d204cff3.webp" tabindex="0" role="button" aria-label="Abrir fotografía Valeria &amp; Mateo">
         <div class="card-media">
-          <img class="imag-lazy-img" src="./assets/valeria-mateo-616c7084.webp" alt="Valeria &amp; Mateo" loading="lazy" decoding="async" style="object-position:center center;background-image:url('data:image/webp;base64,UklGRigEAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggOgIAALAKAJ0BKhwAKgA+2ViiTKglIyIwGq1RABsJQBOmWLf5oZTwHS/4TVgdjWZBIaZLJoPjQ+rfYI8rn1yCI4T+qnHX9YU31lUUTmeUxdY6yl6jH/WVX70fo9nhlpw6bnwA/uif03MLo7usaLcAnSK/dLU1yNzUryV2vxLZ9HhjoIY5/9YfEVyaDdXSl8nuveWhJHISSe5M8vrLs2SSpEnbTTpR3zJ7WyD5k6tcYep/08vQR8pJ0lj3nvyr3Q3vAZdqXe8ibAyPLsjEsyP6A39jjNUAx39n6d3FSt4DWTHWEYHRWiMEWODBjUPhqHmNPRepmSjdGCr/0c0/ELNjAiKf9i2Izez5fvJaDC1ybTO7kOX0dCwL8Ev81GrlodvFv7HzNiXDiQvHlIIP7BsZ5fIZS9jrPeNlgrGzW6vxrk9X9h+r4/jD9Ac4CMwuftnF6X66GteQSqfPXQMT94J7QHKtndXY79oYJL4tkV/VsUDtSes+PWDkUiItRLOfOnuF1at1iELkDnY61FgB5qisOCZhgnZpuGdxpyD6D4lZrT8wQ/4EJvX6IP4rtjzzZbiolbxwpfMqi2XSFIzI6BQgAhsGp7MBQPGIpe3FYqxBcn7CMY8NtumkaBIesLrhZO+CF/vzMgYTcEcKeZQ5kq0LAfqo8cTQCWd6YEBVFXXsUSJb23KK9Rdd5A64VZqsyNL2VGJ1jXsLSKE+QUXaK61+EcpaqWFb/9c70G7xfxyzsqqsnCDkzwCjBRIoFgAAAA==');background-size:cover;background-position:center center;" />
+          <img class="imag-lazy-img" src="./assets/valeria-mateo-d204cff3.webp" alt="Valeria &amp; Mateo" loading="lazy" decoding="async" style="object-position:center center;background-image:url('data:image/webp;base64,UklGRigEAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggOgIAALAKAJ0BKhwAKgA+2ViiTKglIyIwGq1RABsJQBOmWLf5oZTwHS/4TVgdjWZBIaZLJoPjQ+rfYI8rn1yCI4T+qnHX9YU31lUUTmeUxdY6yl6jH/WVX70fo9nhlpw6bnwA/uif03MLo7usaLcAnSK/dLU1yNzUryV2vxLZ9HhjoIY5/9YfEVyaDdXSl8nuveWhJHISSe5M8vrLs2SSpEnbTTpR3zJ7WyD5k6tcYep/08vQR8pJ0lj3nvyr3Q3vAZdqXe8ibAyPLsjEsyP6A39jjNUAx39n6d3FSt4DWTHWEYHRWiMEWODBjUPhqHmNPRepmSjdGCr/0c0/ELNjAiKf9i2Izez5fvJaDC1ybTO7kOX0dCwL8Ev81GrlodvFv7HzNiXDiQvHlIIP7BsZ5fIZS9jrPeNlgrGzW6vxrk9X9h+r4/jD9Ac4CMwuftnF6X66GteQSqfPXQMT94J7QHKtndXY79oYJL4tkV/VsUDtSes+PWDkUiItRLOfOnuF1at1iELkDnY61FgB5qisOCZhgnZpuGdxpyD6D4lZrT8wQ/4EJvX6IP4rtjzzZbiolbxwpfMqi2XSFIzI6BQgAhsGp7MBQPGIpe3FYqxBcn7CMY8NtumkaBIesLrhZO+CF/vzMgYTcEcKeZQ5kq0LAfqo8cTQCWd6YEBVFXXsUSJb23KK9Rdd5A64VZqsyNL2VGJ1jXsLSKE+QUXaK61+EcpaqWFb/9c70G7xfxyzsqqsnCDkzwCjBRIoFgAAAA==');background-size:cover;background-position:center center;" />
           
         </div>
         <div class="card-caption">
@@ -251,9 +229,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="Editorial" data-media-type="photo" data-title="Arquitectura y Silencio" data-meta="Editorial · San Miguel de Allende · 2026" data-img="./assets/arquitectura-y-silencio-388a34a7.webp" tabindex="0" role="button" aria-label="Abrir fotografía Arquitectura y Silencio">
+      <article class="card card-style-bordered card-wide" data-category="Editorial" data-media-type="photo" data-title="Arquitectura y Silencio" data-meta="Editorial · San Miguel de Allende · 2026" data-img="./assets/arquitectura-y-silencio-966d2627.webp" tabindex="0" role="button" aria-label="Abrir fotografía Arquitectura y Silencio">
         <div class="card-media">
-          <img class="imag-lazy-img" src="./assets/arquitectura-y-silencio-388a34a7.webp" alt="Arquitectura y Silencio" loading="lazy" decoding="async" style="object-position:center 18%;background-image:url('data:image/webp;base64,UklGRvADAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggAgIAADAJAJ0BKhwAKgA+3WKnTailo6IwGqgBEBuJZgCl5cApVpYm8jSASp1tQfKF98PqeS6iTDWuSTyzKRXe+iJtCNVfJuYXaGGIPn/4zOOF1VjlvoAA/pCU3Z8C1lXpujMwYuAwGrs+nTGKOMD93k5QnxkWpKKZ0bvW3/7IFCEma/K2hP+t8aT5zJMkxvJeD52ONyn1rT5CC/I9U2jYLi00Xl7rZPZHvRrJSNfnwxBlTN6k+1WrAijR2lV9Gdf7pLkQtEUH/VnsZFhGe3mwxe6YN5p9HK5nMV/hNqF1bVqsokUf7ef/oB9jZOWEUOY+/zPdMY7mObeUdf28AyHRgTdmZ4MP94NphsW6VWM+WuxFK0Feeye4ktJIQ0Nylh0+kbaIAJmg5E2ND5vuKM3WsReDufh4qiBQgJew5vvPAfQ5Qwp0v3l0vr+cK8lyGz5p5mDUzN0BuQB5llPvxvxLspljR+8bQnuTt3FbKLheXY6ArilwPI8IlCJIq67geNyu5V5A2NM8QYxdQwC2EHP2FEByfDUmAI6l0rzminYwkHBFIWn9FL4y2HaxU08SOGHQrwLhjTYOBK5n1XAKEDekMSSixxUj8XeXVoef+73tevwh3/Xf2rWaZvNlkTHFBiO25qbLCvc6SdV3jWb2Hwa/nrOKLwg1huSF2tnhtGWTUYecd6A8AAA=');background-size:cover;background-position:center 18%;" />
+          <img class="imag-lazy-img" src="./assets/arquitectura-y-silencio-966d2627.webp" alt="Arquitectura y Silencio" loading="lazy" decoding="async" style="object-position:center 18%;background-image:url('data:image/webp;base64,UklGRvADAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggAgIAADAJAJ0BKhwAKgA+3WKnTailo6IwGqgBEBuJZgCl5cApVpYm8jSASp1tQfKF98PqeS6iTDWuSTyzKRXe+iJtCNVfJuYXaGGIPn/4zOOF1VjlvoAA/pCU3Z8C1lXpujMwYuAwGrs+nTGKOMD93k5QnxkWpKKZ0bvW3/7IFCEma/K2hP+t8aT5zJMkxvJeD52ONyn1rT5CC/I9U2jYLi00Xl7rZPZHvRrJSNfnwxBlTN6k+1WrAijR2lV9Gdf7pLkQtEUH/VnsZFhGe3mwxe6YN5p9HK5nMV/hNqF1bVqsokUf7ef/oB9jZOWEUOY+/zPdMY7mObeUdf28AyHRgTdmZ4MP94NphsW6VWM+WuxFK0Feeye4ktJIQ0Nylh0+kbaIAJmg5E2ND5vuKM3WsReDufh4qiBQgJew5vvPAfQ5Qwp0v3l0vr+cK8lyGz5p5mDUzN0BuQB5llPvxvxLspljR+8bQnuTt3FbKLheXY6ArilwPI8IlCJIq67geNyu5V5A2NM8QYxdQwC2EHP2FEByfDUmAI6l0rzminYwkHBFIWn9FL4y2HaxU08SOGHQrwLhjTYOBK5n1XAKEDekMSSixxUj8XeXVoef+73tevwh3/Xf2rWaZvNlkTHFBiO25qbLCvc6SdV3jWb2Hwa/nrOKLwg1huSF2tnhtGWTUYecd6A8AAA=');background-size:cover;background-position:center 18%;" />
           
         </div>
         <div class="card-caption">
@@ -262,9 +240,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="XV Años" data-media-type="photo" data-title="Renata — Jardín de Olivos" data-meta="XV Años · Ajijic, Ribera de Chapala · 2026" data-img="./assets/renata-jardin-de-olivos-8b0cf0a7.webp" tabindex="0" role="button" aria-label="Abrir fotografía Renata — Jardín de Olivos">
+      <article class="card card-style-bordered card-wide" data-category="XV Años" data-media-type="photo" data-title="Renata — Jardín de Olivos" data-meta="XV Años · Ajijic, Ribera de Chapala · 2026" data-img="./assets/renata-jardin-de-olivos-2f5099e6.webp" tabindex="0" role="button" aria-label="Abrir fotografía Renata — Jardín de Olivos">
         <div class="card-media">
-          <img class="imag-lazy-img" src="./assets/renata-jardin-de-olivos-8b0cf0a7.webp" alt="Renata — Jardín de Olivos" loading="lazy" decoding="async" style="object-position:center 80%;background-image:url('data:image/webp;base64,UklGRr4DAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg0AEAABAJAJ0BKhwAKgA+3VqlTKilI6IqrfkQG4lAFtnv271/GItssYDHVcw0zx0PYAj26/N1IMwrcmhxy3Ddwhz+S9DVJ2wv6yR4xzGrjnV+lfAyUAD8+nX5EZz61We60HgH5AHQpy3qMwivAH7YB/YQQWeSv5PxsegsdA0qkQGuFKgooz4k4E0qWy8KYr6bF74BPrUHM3i0uK9Mv+giAZTqBjVznVI2eOg9zBFUc2YdIycsEa8M2ozdCi1R+cCsEoMOAvPCssYuSqQvXaTbGYboqW4EjljXY1Qb6YPcDDlGgvJZVDToqQVCO8YKxoMbfrCyOq1DXIKQNafGh4sJZ2gvoA6FQ9cizg+AMkZCeIy5BWcv1knFm2lUTad50N2TOfKUMT9g9t+d0o+Mau3l1rJnqvSTW8P5ajztxUBONoKT76zkG9Wm7uuGHLXjRI5X8pELE3HoUZF71RjeSnIhQfRA0WN9xtiRkEZk76HMkabGN3RSb+hnsKtevpqNgrWUxCUU10l4IQhsFQKlHZK8TCqeoLJgIMaf/HpgUDe9GCtnGB70ikatHitkoj47QH9I4M+28SBuCxYkGOPb0VSYi1bQIAu2cczdHKKzNADeZ+8F2sAA');background-size:cover;background-position:center 80%;" />
+          <img class="imag-lazy-img" src="./assets/renata-jardin-de-olivos-2f5099e6.webp" alt="Renata — Jardín de Olivos" loading="lazy" decoding="async" style="object-position:center 80%;background-image:url('data:image/webp;base64,UklGRr4DAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg0AEAABAJAJ0BKhwAKgA+3VqlTKilI6IqrfkQG4lAFtnv271/GItssYDHVcw0zx0PYAj26/N1IMwrcmhxy3Ddwhz+S9DVJ2wv6yR4xzGrjnV+lfAyUAD8+nX5EZz61We60HgH5AHQpy3qMwivAH7YB/YQQWeSv5PxsegsdA0qkQGuFKgooz4k4E0qWy8KYr6bF74BPrUHM3i0uK9Mv+giAZTqBjVznVI2eOg9zBFUc2YdIycsEa8M2ozdCi1R+cCsEoMOAvPCssYuSqQvXaTbGYboqW4EjljXY1Qb6YPcDDlGgvJZVDToqQVCO8YKxoMbfrCyOq1DXIKQNafGh4sJZ2gvoA6FQ9cizg+AMkZCeIy5BWcv1knFm2lUTad50N2TOfKUMT9g9t+d0o+Mau3l1rJnqvSTW8P5ajztxUBONoKT76zkG9Wm7uuGHLXjRI5X8pELE3HoUZF71RjeSnIhQfRA0WN9xtiRkEZk76HMkabGN3RSb+hnsKtevpqNgrWUxCUU10l4IQhsFQKlHZK8TCqeoLJgIMaf/HpgUDe9GCtnGB70ikatHitkoj47QH9I4M+28SBuCxYkGOPb0VSYi1bQIAu2cczdHKKzNADeZ+8F2sAA');background-size:cover;background-position:center 80%;" />
           
         </div>
         <div class="card-caption">
@@ -273,9 +251,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="Bodas" data-media-type="photo" data-title="Camila &amp; Diego — Edición Monocromo" data-meta="Bodas · Tequila, Jalisco · 2025" data-img="./assets/camila-diego-edicion-monocro-828df2ae.webp" tabindex="0" role="button" aria-label="Abrir fotografía Camila &amp; Diego — Edición Monocromo">
+      <article class="card card-style-bordered" data-category="Bodas" data-media-type="photo" data-title="Camila &amp; Diego — Edición Monocromo" data-meta="Bodas · Tequila, Jalisco · 2025" data-img="./assets/camila-diego-edicion-monocro-5f81e139.webp" tabindex="0" role="button" aria-label="Abrir fotografía Camila &amp; Diego — Edición Monocromo">
         <div class="card-media">
-          <img class="imag-lazy-img imag-mono" src="./assets/camila-diego-edicion-monocro-828df2ae.webp" alt="Camila &amp; Diego — Edición Monocromo" loading="lazy" decoding="async" style="object-position:center center;background-image:url('data:image/webp;base64,UklGRmgDAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggegEAAJAHAJ0BKhwAKgA+3WSnUCilIyKquAoBEBuJYwDKAdwLfXwRPaoQFOvk3ceL2Mpuji+2jlrvykaICjWToiBQXfRH4WZCAAD+9/oQI1NWsqgxW97lTyDF8OxaiH9h6G7V1poNJ5x+XF5ajHUEJa2tH4ylvxmGOOIly47pkst9YkqLq1ywOrjayDxZ0YME+KIDqso1f+8E+giLl5f+2lMvIiU0fz1Nf5k+fc6oPrlvEoDpnpG1TH9/Qoo9Haohudo5EoYUZt3X8JbRLoG9CFKhqMe4YEsD4V00xmEBUS+HOfG1zbqkYAGJqB3x43aKCf0URffUeXnIOLuGlPvUPX4eVBHz2U0BwAVFEb8ydPtkUa9XLEV85aQeNVgVWjBLUiCRiIcH8OTbDQGTgmfAhC9a9cj+NLa6he6PFb5Qo5O3XE9WU97gNA9L22l8/jvo8Q8ak4O4FvEINqvvvxY5Nw5hhA2hFZWO+hWIVEuqydUttnZSDP3KU3mytQAAAA==');background-size:cover;background-position:center center;" />
+          <img class="imag-lazy-img imag-mono" src="./assets/camila-diego-edicion-monocro-5f81e139.webp" alt="Camila &amp; Diego — Edición Monocromo" loading="lazy" decoding="async" style="object-position:center center;background-image:url('data:image/webp;base64,UklGRmgDAABXRUJQVlA4WAoAAAAgAAAAGwAAKQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggegEAAJAHAJ0BKhwAKgA+3WSnUCilIyKquAoBEBuJYwDKAdwLfXwRPaoQFOvk3ceL2Mpuji+2jlrvykaICjWToiBQXfRH4WZCAAD+9/oQI1NWsqgxW97lTyDF8OxaiH9h6G7V1poNJ5x+XF5ajHUEJa2tH4ylvxmGOOIly47pkst9YkqLq1ywOrjayDxZ0YME+KIDqso1f+8E+giLl5f+2lMvIiU0fz1Nf5k+fc6oPrlvEoDpnpG1TH9/Qoo9Haohudo5EoYUZt3X8JbRLoG9CFKhqMe4YEsD4V00xmEBUS+HOfG1zbqkYAGJqB3x43aKCf0URffUeXnIOLuGlPvUPX4eVBHz2U0BwAVFEb8ydPtkUa9XLEV85aQeNVgVWjBLUiCRiIcH8OTbDQGTgmfAhC9a9cj+NLa6he6PFb5Qo5O3XE9WU97gNA9L22l8/jvo8Q8ak4O4FvEINqvvvxY5Nw5hhA2hFZWO+hWIVEuqydUttnZSDP3KU3mytQAAAA==');background-size:cover;background-position:center center;" />
           
         </div>
         <div class="card-caption">
@@ -284,9 +262,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="XV Años" data-media-type="photo" data-title="Mariana — Estudio de Luz" data-meta="XV Años · Guadalajara, Jalisco · 2025" data-img="./assets/mariana-estudio-de-luz-17dd4ea7.webp" tabindex="0" role="button" aria-label="Abrir fotografía Mariana — Estudio de Luz">
+      <article class="card card-style-bordered card-tall" data-category="XV Años" data-media-type="photo" data-title="Mariana — Estudio de Luz" data-meta="XV Años · Guadalajara, Jalisco · 2025" data-img="./assets/mariana-estudio-de-luz-9c066dad.webp" tabindex="0" role="button" aria-label="Abrir fotografía Mariana — Estudio de Luz">
         <div class="card-media">
-          <img class="imag-lazy-img imag-mono" src="./assets/mariana-estudio-de-luz-17dd4ea7.webp" alt="Mariana — Estudio de Luz" loading="lazy" decoding="async" style="object-position:45% 18%;background-image:url('data:image/webp;base64,UklGRvgCAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggCgEAANAFAJ0BKhwAEwA+3V6oTiilI6IwGAgBEBuJbACdAywTmQVXH6WXioucxDWOZzNLWik+irPc1iAA9pAReTKzf8x0mlBLgeEeiIViJ5iCx5zzfE02jd6++2Ho6pzOEuPfBIz8OdhFruCw3hRYqP5pvNizFDVbjZ9y90ZSUcixyjYOmyCwtwt4KSPYCIdVhT/zywKJBr79ODT/tbu3KMBBlUC5WCIlX0Xs/cwImtQEzflt28HoxMfcOu10CRY9OR+cInJMj9MMsut2olYDbqhz+8//aiUnoYTToJ0EHn1B6RBhf9TcMxDf6l+Lm1nT0g7W9BCGT0K+FWBnMLgnsRTFrmU8Z6NlU7/aAAAA');background-size:cover;background-position:45% 18%;" />
+          <img class="imag-lazy-img imag-mono" src="./assets/mariana-estudio-de-luz-9c066dad.webp" alt="Mariana — Estudio de Luz" loading="lazy" decoding="async" style="object-position:45% 18%;background-image:url('data:image/webp;base64,UklGRvgCAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggCgEAANAFAJ0BKhwAEwA+3V6oTiilI6IwGAgBEBuJbACdAywTmQVXH6WXioucxDWOZzNLWik+irPc1iAA9pAReTKzf8x0mlBLgeEeiIViJ5iCx5zzfE02jd6++2Ho6pzOEuPfBIz8OdhFruCw3hRYqP5pvNizFDVbjZ9y90ZSUcixyjYOmyCwtwt4KSPYCIdVhT/zywKJBr79ODT/tbu3KMBBlUC5WCIlX0Xs/cwImtQEzflt28HoxMfcOu10CRY9OR+cInJMj9MMsut2olYDbqhz+8//aiUnoYTToJ0EHn1B6RBhf9TcMxDf6l+Lm1nT0g7W9BCGT0K+FWBnMLgnsRTFrmU8Z6NlU7/aAAAA');background-size:cover;background-position:45% 18%;" />
           
         </div>
         <div class="card-caption">
@@ -295,9 +273,9 @@
         </div>
       </article>
 
-      <article class="card card-style-minimal" data-category="Editorial" data-media-type="photo" data-title="Forma y Sombra — Serie B&amp;N" data-meta="Editorial · Los Ángeles, EE. UU. · 2025" data-img="./assets/forma-y-sombra-serie-b-n-357fb90b.webp" tabindex="0" role="button" aria-label="Abrir fotografía Forma y Sombra — Serie B&amp;N">
+      <article class="card card-style-bordered card-wide" data-category="Editorial" data-media-type="photo" data-title="Forma y Sombra — Serie B&amp;N" data-meta="Editorial · Los Ángeles, EE. UU. · 2025" data-img="./assets/forma-y-sombra-serie-b-n-0293e38e.webp" tabindex="0" role="button" aria-label="Abrir fotografía Forma y Sombra — Serie B&amp;N">
         <div class="card-media">
-          <img class="imag-lazy-img imag-mono" src="./assets/forma-y-sombra-serie-b-n-357fb90b.webp" alt="Forma y Sombra — Serie B&amp;N" loading="lazy" decoding="async" style="object-position:50% 22%;background-image:url('data:image/webp;base64,UklGRiQDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggNgEAAHAGAJ0BKhwAEwA+3WSoTaimI6IwGAgBEBuJQBOgZYMPFMu8YL1wOVyDYrXJP3jh6AKbOjD01TyzaHqYAADOKI943YBpzqnY03T8FKYd84jTd6ZV3CFv2Jzuv1QW3/WMSwtNADo3Ia9RHbjGgb6kEh4G1Xoq5T1DI4Cp08SY/aY5Z5WEFTRMwj98QK1kszwatg5kpdU8ILZRnTvgs3il9oaVlBG4RLVW06lC7MI9wC448aCZBIdPR4pmmYEzdFpUXCRYE08vZaNK59+fEq8KX1Yqio5yqYKbXAScqx7dzta8bUEs6ZTk2RTLgEuwTFbffOpvAhOsukLZYLk9TC3C1O/p31tOddGStwKJsUA/81/Vv+ST7Qt7sy+SlP2lQLU8sENBsZXznLS7z2PDkri92WnANoDAAAA=');background-size:cover;background-position:50% 22%;" />
+          <img class="imag-lazy-img imag-mono" src="./assets/forma-y-sombra-serie-b-n-0293e38e.webp" alt="Forma y Sombra — Serie B&amp;N" loading="lazy" decoding="async" style="object-position:50% 22%;background-image:url('data:image/webp;base64,UklGRiQDAABXRUJQVlA4WAoAAAAgAAAAGwAAEgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggNgEAAHAGAJ0BKhwAEwA+3WSoTaimI6IwGAgBEBuJQBOgZYMPFMu8YL1wOVyDYrXJP3jh6AKbOjD01TyzaHqYAADOKI943YBpzqnY03T8FKYd84jTd6ZV3CFv2Jzuv1QW3/WMSwtNADo3Ia9RHbjGgb6kEh4G1Xoq5T1DI4Cp08SY/aY5Z5WEFTRMwj98QK1kszwatg5kpdU8ILZRnTvgs3il9oaVlBG4RLVW06lC7MI9wC448aCZBIdPR4pmmYEzdFpUXCRYE08vZaNK59+fEq8KX1Yqio5yqYKbXAScqx7dzta8bUEs6ZTk2RTLgEuwTFbffOpvAhOsukLZYLk9TC3C1O/p31tOddGStwKJsUA/81/Vv+ST7Qt7sy+SlP2lQLU8sENBsZXznLS7z2PDkri92WnANoDAAAA=');background-size:cover;background-position:50% 22%;" />
           
         </div>
         <div class="card-caption">
@@ -307,8 +285,8 @@
       </article></div></div></section>
     
     
-    <section id="servicios"><div class="container"><div class="section-head align-center"><p class="kicker">Coberturas y producción</p><h2>Servicios diseñados para perdurar</h2><p class="muted">Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal.</p></div><div class="services-grid services-grid2">
-      <article class="service-card card-style-minimal">
+    <section id="servicios"><div class="container"><div class="section-head"><p class="kicker">Coberturas y producción</p><h2>Servicios diseñados para perdurar</h2><p class="muted">Cada proyecto se aborda con dirección artística discreta, luz natural y una narrativa visual atemporal.</p></div><div class="services-grid services-grid2">
+      <article class="service-card card-style-bordered">
         <span class="service-num">01.</span>
         <h3>Bodas</h3>
         <p>Cobertura documental y editorial de fotografía y video.</p>
@@ -316,7 +294,7 @@
         <a class="link-cta" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20y%20paquetes%20para%20cobertura%20de%20Boda." target="_blank" rel="noopener noreferrer">Consultar disponibilidad ↗</a>
       </article>
 
-      <article class="service-card card-style-minimal">
+      <article class="service-card card-style-bordered">
         <span class="service-num">02.</span>
         <h3>XV Años</h3>
         <p>Sesiones previas, cobertura de evento y video cinematográfico.</p>
@@ -324,7 +302,7 @@
         <a class="link-cta" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20y%20paquetes%20para%20XV%20A%C3%B1os." target="_blank" rel="noopener noreferrer">Consultar disponibilidad ↗</a>
       </article>
 
-      <article class="service-card card-style-minimal">
+      <article class="service-card card-style-bordered">
         <span class="service-num">03.</span>
         <h3>Sesiones de Estudio y Editorial</h3>
         <p>Retratos con iluminación cuidada y acabado natural.</p>
@@ -332,7 +310,7 @@
         <a class="link-cta" href="https://wa.me/3481237148?text=Hola%20IMAG%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20una%20Sesi%C3%B3n%20de%20Estudio%20o%20Editorial." target="_blank" rel="noopener noreferrer">Consultar disponibilidad ↗</a>
       </article>
 
-      <article class="service-card card-style-minimal">
+      <article class="service-card card-style-bordered">
         <span class="service-num">04.</span>
         <h3>Cobertura de Destino</h3>
         <p>Disponibilidad para viajar a cualquier punto de México y EE. UU.</p>
